@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "turboclient",
+  "version": "1.0.0",
+  "name": "TurboClient",
+  "description": "Оптимизированный чит для ReallyWorld",
+  "entrypoints": {
+    "client": [
+      "com.yourname.client.ClientMod"
+    ]
+  }
+}
